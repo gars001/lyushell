@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vanilla Cake - Lyushell</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:linear-gradient(180deg,#0a0a0a,#141414);
+color:white;
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+/* container */
+
+.container{
+display:flex;
+gap:60px;
+background:rgba(20,20,20,0.7);
+backdrop-filter:blur(10px);
+padding:50px;
+border-radius:25px;
+box-shadow:0 10px 40px rgba(0,0,0,0.6);
+max-width:900px;
+}
+
+/* gambar parfum */
+
+.product-img img{
+width:260px;
+transition:0.4s;
+}
+
+.product-img img:hover{
+transform:scale(1.08);
+}
+
+/* info produk */
+
+.product-info{
+max-width:420px;
+}
+
+.product-info h1{
+font-size:34px;
+margin-bottom:15px;
+color:#e6b85c;
+}
+
+.product-info p{
+color:#cfcfcf;
+line-height:1.6;
+margin-bottom:25px;
+}
+
+/* aroma notes */
+
+.notes{
+margin-bottom:30px;
+}
+
+.notes span{
+display:inline-block;
+background:#1f1f1f;
+padding:8px 14px;
+border-radius:20px;
+margin:5px;
+font-size:14px;
+}
+
+/* tombol */
+
+.btn{
+display:inline-block;
+padding:14px 30px;
+background:#e6b85c;
+color:black;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+.btn:hover{
+background:white;
+transform:translateY(-3px);
+}
+
+.back{
+margin-left:15px;
+background:#222;
+color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="product-img">
+<img src="poto/IMG_20260423_125801.jpg">
+</div>
+
+<div class="product-info">
+
+<h1>Scandal</h1>
+
+<p>
+Parfume scandal meniliki aroma manis seperti madu caramel dengan sentuhan floral elegan,
+ memberikan kesan feminim, seksi, dan percaya diri. Cocok di pakai malam hari
+  atau acara spesial karena wanginya kuat dan tahan lama.
+</p>
+
+<div class="notes">
+<span>Fruity lembut</span>
+<span>Madu</span>
+<span>Patchouli</span>
+<span>Caramel</span>
+</div>
+
+<a href="https://wa.me/6288295622883" class="btn">Beli Sekarang</a>
+<a href="index.html" class="btn back">Kembali</a>
+
+</div>
+
+</div>
+
+</body>
+</html>

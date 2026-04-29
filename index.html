@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="id">
+<head> 
+
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lyushel id</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+ 
+
+<style>
+
+.instagram{
+display:inline-block;
+margin-top:10px;
+background:#E1306C;
+padding:10px 25px;
+border-radius:20px;
+text-decoration:none;
+color:white;
+font-weight:500;
+}
+
+.instagram:hover{
+transform:scale(1.05);
+}
+
+
+/* COMMENT */
+
+.comment-box{
+margin-top:60px;
+max-width:600px;
+margin-left:auto;
+margin-right:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.comment-box input,
+.comment-box textarea{
+padding:12px;
+border:none;
+border-radius:8px;
+background:#1a1a1a;
+color:white;
+}
+
+.comment-box button{
+background:#e6b85c;
+border:none;
+padding:12px;
+border-radius:20px;
+cursor:pointer;
+font-weight:600;
+}
+
+.comment-item{
+background:#141414;
+padding:15px;
+border-radius:10px;
+margin-top:10px;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;scroll-behavior:smooth}
+
+body{
+background:linear-gradient(180deg,#050505,#0f0f0f,#050505);
+color:white;
+}
+
+/* NAVBAR */
+
+nav{
+position:fixed;
+width:100%;
+top:0;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:rgba(0,0,0,0.55);
+backdrop-filter:blur(10px);
+z-index:1000
+}
+
+.logo{font-size:22px;font-weight:600;letter-spacing:4px}
+
+nav{
+position:fixed;
+width:100%;
+top:0;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+background:rgba(0,0,0,0.55);
+backdrop-filter:blur(12px);
+border-bottom:1px solid #1a1a1a;
+transition:0.3s;
+}
+
+
+nav ul li a{
+position:relative;
+}
+
+nav ul li a::after{
+content:"";
+position:absolute;
+left:0;
+bottom:-5px;
+width:0%;
+height:2px;
+background:#e6b85c;
+transition:.3s;
+}
+
+nav ul li a:hover::after{
+width:100%;
+}
+
+
+.hero-text{
+position:relative;
+max-width:540px;
+z-index:2;
+animation:fadeUp 1.2s ease;
+}
+
+@keyframes fadeUp{
+0%{
+opacity:0;
+transform:translateY(40px);
+}
+100%{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+
+
+nav ul{display:flex;gap:30px;list-style:none}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-size:14px;
+transition:.3s
+}
+
+nav ul li a:hover{color:#e6b85c}
+
+/* HERO */
+
+.hero{
+height:100vh;
+position:relative;
+overflow:hidden;
+display:flex;
+align-items:center;
+padding:0 8%
+}
+
+.hero video{
+position:absolute;
+width:100%;
+height:100%;
+object-fit:cover;
+left:0;
+top:0;
+filter:brightness(40%)
+}
+
+.hero-text{position:relative;max-width:540px;z-index:2}
+
+.hero h1{font-size:68px;line-height:1.1;margin-bottom:10px}
+
+.hero p{color:#d0d0d0;margin-bottom:25px}
+
+.btn{
+background:#e6b85c;
+color:black;
+padding:14px 34px;
+border-radius:40px;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+box-shadow:0 6px 20px rgba(230,184,92,0.4);
+}
+
+.btn:hover{
+background:white;
+transform:translateY(-4px) scale(1.05);
+}
+
+.btn:hover{background:white;transform:translateY(-3px)}
+
+/* FLOATING PERFUME */
+
+.floating{
+position:absolute;
+right:10%;
+bottom:10%;
+width:260px;
+animation:float 4s ease-in-out infinite
+}
+.gg{
+position:absolute;
+right:1%;
+bottom: 0%;
+width:150px;
+
+}
+@keyframes float{
+0%{transform:translateY(0)}
+50%{transform:translateY(-20px)}
+100%{transform:translateY(0)}
+}
+
+/* COLLECTION */
+
+.collection{padding:120px 8%;text-align:center}
+
+.collection h2{font-size:42px;margin-bottom:60px}
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:35px
+}
+
+.card{
+background:rgba(20,20,20,0.7);
+backdrop-filter:blur(10px);
+padding:22px;
+border-radius:20px;
+transition:.4s;
+border:1px solid #222;
+position:relative;
+overflow:hidden;
+}
+
+
+.card:hover{
+transform:translateY(-12px) scale(1.04);
+border-color:#e6b85c;
+box-shadow:0 10px 40px rgba(230,184,92,0.25);
+}
+
+.card::before{
+content:"";
+position:absolute;
+width:120%;
+height:120%;
+background:radial-gradient(circle,#e6b85c22,transparent 60%);
+top:-40%;
+left:-40%;
+opacity:0;
+transition:.4s
+}
+
+.card:hover::before{opacity:1}
+
+.card:hover{
+transform:translateY(-12px) scale(1.03);
+border-color:#e6b85c
+}
+
+.card img{width:100%;border-radius:12px}
+
+.card h3{margin-top:14px}
+
+.card p{font-size:14px;color:#bfbfbf;margin-top:6px}
+
+/* ABOUT */
+
+.about{padding:120px 18%;text-align:center;background:#101010}
+
+.about h2{font-size:40px;margin-bottom:20px}
+
+.about p{color:#cfcfcf;line-height:1.8}
+
+/* REVIEWS */
+
+.review-section{padding:120px 8%;text-align:center}
+
+.review-section h2{font-size:40px;margin-bottom:50px}
+
+.review-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px
+}
+.comment-item span{
+display:block;
+margin-top:5px;
+color:#e6b85c;
+font-size:13px;
+}
+
+.review{
+background:#141414;
+padding:26px;
+border-radius:18px;
+border:1px solid #222
+}
+
+.review p{color:#cfcfcf;font-size:14px;margin-bottom:10px}
+
+.review h4{color:#e6b85c;font-weight:500}
+
+/* CTA */
+
+.cta{
+padding:120px 8%;
+text-align:center;
+background:#101010
+}
+
+.cta h2{font-size:38px;margin-bottom:15px}
+
+.cta p{color:#cfcfcf;margin-bottom:30px}
+
+.whatsapp{
+background:#25D366;
+color:white;
+padding:16px 40px;
+border-radius:40px;
+text-decoration:none;
+font-weight:600;
+transition:.3s
+}
+
+.whatsapp:hover{transform:scale(1.08)}
+
+/* FOOTER */
+
+footer{text-align:center;padding:30px;background:#060606;color:#777}
+
+/* SCROLL ANIMATION */
+
+.reveal{opacity:0;transform:translateY(40px);transition:all .9s}
+
+.reveal.active{opacity:1;transform:translateY(0)}
+
+/* MOBILE */
+
+@media(max-width:768px){
+.hero h1{font-size:44px}
+.hero{padding-top:120px}
+.floating{display:none}
+}
+
+</style>
+</head>
+
+
+<script>
+
+function bukaProduk(link){
+window.location.href = link
+}
+
+</script>
+
+<body>
+
+
+
+
+</div>
+
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#collection">Collection</a></li>
+<li><a href="#about">About</a></li>
+<!-- <li><a href="#review">Review</a></li> -->
+<li><a href="https://instagram.com/lyushell.id" target="_blank">Instagram</a></li>
+<img src="poto/Picsart_26-04-29_15-54-50-919.jpg" class="gg">
+</ul>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<video autoplay muted loop>
+<source src="poto/videoplayback (2).mp4" type="video/mp4">
+</video>
+
+<div class="hero-text">
+<h1>Lyushell id</h1>
+<p>parfum dengan aroma elegan, segar, dan lembut yang memberikan kesan mewah serta meningkatkan rasa percaya diri saat digunakan.</p>
+<a href="#collection" class="btn">Explore Collection</a>
+</div>
+
+<img src="poto/Picsart_26-04-29_15-54-50-919.jpg" class="floating">
+
+</section>
+
+<!-- COLLECTION -->
+
+<section class="collection reveal" id="collection">
+<h2>Our Collection</h2>
+
+<div class="product-grid">
+
+<div class="card" onclick="bukaProduk('vanila.html')">
+<img src="poto/Picsart_26-03-15_21-54-11-775.jpg">
+<h3>Vanilla Cake</h3>
+<p>Vanilla creamy yang lembut dan elegan.</p>
+</div>
+
+<div class="card" onclick="bukaProduk('strawberry.html')">
+<img src="poto/IMG_20260429_154724.jpg">
+<h3>Strawberry Cake</h3>
+<p>Aroma strawberry manis yang playful..</p>
+</div>
+
+
+<div class="card" onclick="bukaProduk('wine.html')">
+<img src="poto/IMG_20260429_162424.jpg">
+<h3>Wine Cake</h3>
+<p>Wine cake terasa hangat, creamy, dan sedikit fruity.</p>
+</div>
+
+<div class="card" onclick="bukaProduk('apple.html')">
+<img src="poto/IMG_20260429_161517.jpg">
+<h3>Apple Cake</h3>
+<p>manis dan segar seperti kue apel yang baru dipanggang.</p>
+</div>
+
+
+<div class="card" onclick="bukaProduk('melon.html')">
+<img src="poto/IMG_20260429_161250.jpg">
+<h3>Melon Cake</h3>
+<p>Aromanya terasa ringan, creamy, dan menyegarkan.</p>
+</div>
+
+
+<div class="card" onclick="bukaProduk('scandal.html')">
+<img src="poto/IMG_20260423_125801.jpg">
+<h3>Scandal</h3>
+<p>Aroma sensual yang berani dan memikat.</p>
+</div>
+
+
+
+<div class="card" onclick="bukaProduk('scava.html')">
+<img src="poto/Picsart_26-04-21_17-59-01-263.jpg">
+<h3>Scava</h3>
+<p>memiliki aroma elegan dengan perpaduan wangi segar, manis, dan sedikit hangat yang memberikan kesan mewah serta maskulin.</p>
+</div>
+
+
+</div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="about reveal" id="about">
+<h2>About Our Brand</h2>
+<p>
+Lyushell Parfum parfum dengan aroma elegan, segar, dan lembut yang memberikan kesan mewah serta meningkatkan rasa percaya diri saat digunakan.
+</p>
+</section>
+
+<!-- REVIEWS -->
+
+<!-- <section class="review-section reveal" id="review">
+<h2>Customer Reviews</h2>
+
+<div class="review-grid"> -->
+
+<!-- <div class="review">
+<p>"Wanginya tahan lama dan elegan banget. Banyak yang nanya pakai parfum apa."</p>
+<h4>zahra</h4>
+</div>
+
+<div class="review">
+<p>"Packaging dan aromanya terasa premium. Cocok banget buat hadiah."</p>
+<h4>diva</h4>
+</div>
+
+<div class="review">
+<p>"Vanilla Ice favoritku. Manis tapi tetap classy."</p>
+<h4>Salsa</h4>
+</div> -->
+
+
+<!-- COMMENT FORM -->
+
+<!-- <div class="comment-box">
+<h3>Tulis Komentar</h3>
+
+<input type="text" id="nama" placeholder="Nama kamu">
+
+<textarea id="komentar" placeholder="Tulis komentar..."></textarea>
+
+<select id="rating">
+<option value="5">⭐⭐⭐⭐⭐</option>
+<option value="4">⭐⭐⭐⭐</option>
+<option value="3">⭐⭐⭐</option>
+<option value="2">⭐⭐</option>
+<option value="1">⭐</option>
+</select>
+
+<button onclick="kirimKomentar()">Kirim Komentar</button>
+
+<div id="daftarKomentar"></div>
+
+</div> -->
+</section>
+
+<!-- CTA -->
+
+<section class="cta reveal">
+<h2>Order Sekarang</h2>
+<p>Klik tombol di bawah untuk memesan parfum melalui WhatsApp.</p>
+<a class="whatsapp" href="https://wa.me/6288295622883">Order via WhatsApp</a>
+</section>
+
+<footer>
+
+<p>Follow Us</p>
+
+<a href="https://instagram.com/lyushell.id" target="_blank" class="instagram">
+Instagram Lyushell.id
+</a>
+
+<p>© 2024 Lyushell id</p>
+
+</footer>
+
+<script>
+
+function reveal(){
+var reveals=document.querySelectorAll('.reveal');
+for(var i=0;i<reveals.length;i++){
+var windowHeight=window.innerHeight;
+var elementTop=reveals[i].getBoundingClientRect().top;
+var elementVisible=120;
+if(elementTop < windowHeight - elementVisible){
+reveals[i].classList.add('active');
+}
+}
+}
+
+window.addEventListener('scroll',reveal);
+
+</script>
+<script>
+
+function kirimKomentar(){
+
+let nama=document.getElementById("nama").value;
+let komentar=document.getElementById("komentar").value;
+let rating=document.getElementById("rating").value;
+
+if(nama=="" || komentar==""){
+alert("Isi nama dan komentar dulu");
+return;
+}
+
+let tanggal=new Date().toLocaleDateString("id-ID",{
+day:'numeric',
+month:'long',
+year:'numeric'
+});
+
+let box=document.getElementById("daftarKomentar");
+
+let komentarBaru=document.createElement("div");
+komentarBaru.className="comment-item";
+
+let bintang="⭐".repeat(rating);
+
+komentarBaru.innerHTML=`
+<b>${nama}</b>
+<p>${komentar}</p>
+<span>${bintang} | ${tanggal}</span>
+`;
+
+box.appendChild(komentarBaru);
+
+
+// SIMPAN KE LOCAL STORAGE
+let data=JSON.parse(localStorage.getItem("komentar"))||[];
+
+data.push({nama,komentar,rating,tanggal});
+
+localStorage.setItem("komentar",JSON.stringify(data));
+
+document.getElementById("nama").value="";
+document.getElementById("komentar").value="";
+}
+window.onload=function(){
+
+let data=JSON.parse(localStorage.getItem("komentar"))||[];
+
+let box=document.getElementById("daftarKomentar");
+
+data.forEach(item=>{
+
+let div=document.createElement("div");
+div.className="comment-item";
+
+let bintang="⭐".repeat(item.rating);
+
+div.innerHTML=`
+<b>${item.nama}</b>
+<p>${item.komentar}</p>
+<span>${bintang} | ${item.tanggal}</span>
+`;
+
+box.appendChild(div);
+
+});
+
+}
+
+</script>
+</body>
+</html>
